@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build CLI
+        run: make
+
+      - name: Run tests
+        run: make test
+
+      - name: Generate demo maps
+        run: make demo
+
+      - name: Upload generated maps
+        uses: actions/upload-artifact@v4
+        with:
+          name: demo-maps
+          path: docs/*.svg

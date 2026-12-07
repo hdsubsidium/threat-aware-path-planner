@@ -1,0 +1,16 @@
+# Urban corridor: a large threat ring sits directly on the direct line between
+# a western staging point and an eastern delivery point. A city block to the
+# south narrows the detour, and a second ring watches the northern approach, so
+# the planner has to trade extra distance against exposure.
+size 140 90
+cell 1.0
+start 6 45
+goal 134 45
+weight 2.0
+rrt 5000
+
+threat 58 45 26 1.00
+threat 100 52 18 0.80
+
+nofly block_a 74 55 88 55 88 70 74 70
+nofly block_b 108 24 122 24 122 38 108 38

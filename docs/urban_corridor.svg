@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="725" viewBox="0 0 960 725" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fbfbf7"/>
+<defs>
+  <radialGradient id="zone0">
+    <stop offset="0" stop-color="#d73027" stop-opacity="0.60"/>
+    <stop offset="0.55" stop-color="#fdae61" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#fee090" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="zone1">
+    <stop offset="0" stop-color="#d73027" stop-opacity="0.52"/>
+    <stop offset="0.55" stop-color="#fdae61" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#fee090" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#555555" stroke-width="1.2" opacity="0.45"/>
+  </pattern>
+</defs>
+<rect x="34.00" y="66.00" width="892.00" height="573.43" fill="#f3f5f0" stroke="#b9c0b4"/>
+<circle cx="403.54" cy="352.71" r="165.66" fill="url(#zone0)"/>
+<circle cx="403.54" cy="352.71" r="165.66" fill="none" stroke="#b2182b" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="671.14" cy="308.11" r="114.69" fill="url(#zone1)"/>
+<circle cx="671.14" cy="308.11" r="114.69" fill="none" stroke="#b2182b" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+<polygon points="505.49,289.00 594.69,289.00 594.69,193.43 505.49,193.43 " fill="url(#hatch)" stroke="#3f3f3f" stroke-width="1.2"/>
+<text x="550.09" y="244.21" font-size="9" fill="#333333" text-anchor="middle">block_a</text>
+<polygon points="722.11,486.51 811.31,486.51 811.31,397.31 722.11,397.31 " fill="url(#hatch)" stroke="#3f3f3f" stroke-width="1.2"/>
+<text x="766.71" y="444.91" font-size="9" fill="#333333" text-anchor="middle">block_b</text>
+<g stroke="#1b1b1b" stroke-opacity="0.07" stroke-width="1">
+<line x1="161.43" y1="66.00" x2="161.43" y2="639.43"/>
+<line x1="288.86" y1="66.00" x2="288.86" y2="639.43"/>
+<line x1="416.29" y1="66.00" x2="416.29" y2="639.43"/>
+<line x1="543.71" y1="66.00" x2="543.71" y2="639.43"/>
+<line x1="671.14" y1="66.00" x2="671.14" y2="639.43"/>
+<line x1="798.57" y1="66.00" x2="798.57" y2="639.43"/>
+<line x1="34.00" y1="512.00" x2="926.00" y2="512.00"/>
+<line x1="34.00" y1="384.57" x2="926.00" y2="384.57"/>
+<line x1="34.00" y1="257.14" x2="926.00" y2="257.14"/>
+<line x1="34.00" y1="129.71" x2="926.00" y2="129.71"/>
+</g>
+<g font-size="10" fill="#6f6f6f">
+<text x="34.00" y="653.43" text-anchor="middle">0</text>
+<text x="161.43" y="653.43" text-anchor="middle">20</text>
+<text x="288.86" y="653.43" text-anchor="middle">40</text>
+<text x="416.29" y="653.43" text-anchor="middle">60</text>
+<text x="543.71" y="653.43" text-anchor="middle">80</text>
+<text x="671.14" y="653.43" text-anchor="middle">100</text>
+<text x="798.57" y="653.43" text-anchor="middle">120</text>
+<text x="926.00" y="653.43" text-anchor="middle">140</text>
+<text x="28.00" y="642.43" text-anchor="end">0</text>
+<text x="28.00" y="515.00" text-anchor="end">20</text>
+<text x="28.00" y="387.57" text-anchor="end">40</text>
+<text x="28.00" y="260.14" text-anchor="end">60</text>
+<text x="28.00" y="132.71" text-anchor="end">80</text>
+</g>
+<polyline fill="none" stroke="#f4a582" stroke-width="1.40" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" points="72.23,352.71 75.41,349.53 81.79,349.53 88.16,349.53 94.53,349.53 100.90,349.53 107.27,349.53 113.64,349.53 120.01,349.53 126.39,349.53 132.76,349.53 139.13,349.53 145.50,349.53 151.87,349.53 158.24,349.53 164.61,349.53 170.99,355.90 177.36,362.27 183.73,368.64 190.10,375.01 196.47,381.39 202.84,387.76 209.21,394.13 215.59,400.50 221.96,406.87 228.33,413.24 234.70,419.61 241.07,425.99 247.44,432.36 253.81,438.73 260.19,445.10 266.56,451.47 272.93,457.84 279.30,464.21 285.67,470.59 292.04,476.96 298.41,483.33 304.79,489.70 311.16,496.07 317.53,496.07 323.90,496.07 330.27,496.07 336.64,496.07 343.01,496.07 349.39,496.07 355.76,496.07 362.13,496.07 368.50,496.07 374.87,496.07 381.24,496.07 387.61,496.07 393.99,496.07 400.36,496.07 406.73,496.07 413.10,496.07 419.47,496.07 425.84,496.07 432.21,496.07 438.59,496.07 444.96,496.07 451.33,496.07 457.70,496.07 464.07,496.07 470.44,496.07 476.81,496.07 483.19,496.07 489.56,496.07 495.93,496.07 502.30,489.70 508.67,483.33 515.04,476.96 521.41,470.59 527.79,464.21 534.16,457.84 540.53,451.47 546.90,451.47 553.27,451.47 559.64,451.47 566.01,451.47 572.39,451.47 578.76,451.47 585.13,451.47 591.50,451.47 597.87,451.47 604.24,451.47 610.61,451.47 616.99,451.47 623.36,451.47 629.73,451.47 636.10,451.47 642.47,451.47 648.84,451.47 655.21,445.10 661.59,438.73 667.96,432.36 674.33,425.99 680.70,419.61 687.07,413.24 693.44,406.87 699.81,400.50 706.19,394.13 712.56,387.76 718.93,387.76 725.30,387.76 731.67,387.76 738.04,387.76 744.41,387.76 750.79,387.76 757.16,387.76 763.53,381.39 769.90,381.39 776.27,381.39 782.64,381.39 789.01,381.39 795.39,381.39 801.76,381.39 808.13,381.39 814.50,381.39 820.87,381.39 827.24,381.39 833.61,381.39 839.99,381.39 846.36,381.39 852.73,381.39 859.10,381.39 865.47,375.01 871.84,368.64 878.21,362.27 884.59,355.90 890.96,349.53 887.77,352.71 "/>
+<polyline fill="none" stroke="#b2182b" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" points="72.23,352.71 317.53,496.07 495.93,496.07 674.33,425.99 718.93,387.76 878.21,362.27 887.77,352.71 "/>
+<polyline fill="none" stroke="#92c5de" stroke-width="1.40" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" points="72.23,352.71 88.04,364.56 117.75,381.13 137.70,388.81 176.13,403.68 212.61,420.64 243.51,443.88 271.91,459.33 295.54,470.93 323.36,484.10 365.66,496.97 407.18,508.06 444.03,502.47 473.72,493.95 501.28,483.02 535.08,464.64 571.77,445.17 598.66,437.71 634.19,431.98 661.25,418.33 690.20,405.13 725.78,380.78 761.72,382.29 793.09,373.19 830.06,354.11 852.96,352.60 887.77,352.71 887.77,352.71 "/>
+<polyline fill="none" stroke="#2166ac" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" points="72.23,352.71 323.36,484.10 365.66,496.97 407.18,508.06 444.03,502.47 473.72,493.95 690.20,405.13 725.78,380.78 793.09,373.19 887.77,352.71 "/>
+<circle cx="72.23" cy="352.71" r="6" fill="#1a9850" stroke="#ffffff" stroke-width="2"/>
+<text x="72.23" y="355.91" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">S</text>
+<circle cx="887.77" cy="352.71" r="6" fill="#d62728" stroke="#ffffff" stroke-width="2"/>
+<text x="887.77" y="355.91" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">G</text>
+<rect x="46.00" y="78.00" width="246.00" height="90.00" fill="#ffffff" fill-opacity="0.88" stroke="#d0d0c8" rx="3"/>
+<line x1="56.00" y1="96.00" x2="86.00" y2="96.00" stroke="#f4a582" stroke-width="1.40" stroke-dasharray="6 4"/>
+<text x="94.00" y="99.50" font-size="11" fill="#333333">A* raw</text>
+<line x1="56.00" y1="115.00" x2="86.00" y2="115.00" stroke="#b2182b" stroke-width="2.60"/>
+<text x="94.00" y="118.50" font-size="11" fill="#333333">A* smoothed</text>
+<line x1="56.00" y1="134.00" x2="86.00" y2="134.00" stroke="#92c5de" stroke-width="1.40" stroke-dasharray="6 4"/>
+<text x="94.00" y="137.50" font-size="11" fill="#333333">RRT* raw</text>
+<line x1="56.00" y1="153.00" x2="86.00" y2="153.00" stroke="#2166ac" stroke-width="2.60"/>
+<text x="94.00" y="156.50" font-size="11" fill="#333333">RRT* smoothed</text>
+<g stroke="#333333" stroke-width="2">
+<line x1="34.00" y1="687.43" x2="352.57" y2="687.43"/>
+<line x1="34.00" y1="682.43" x2="34.00" y2="692.43"/>
+<line x1="352.57" y1="682.43" x2="352.57" y2="692.43"/>
+</g>
+<text x="360.57" y="691.43" font-size="11" fill="#333333">50 m</text>
+<text x="34.00" y="28" font-size="18" font-weight="bold" fill="#1a1a1a">Threat-aware route plan - urban_corridor</text>
+<text x="34.00" y="48" font-size="12" fill="#5c5c5c">A* red, RRT* blue; dashed lines are raw planner output; threat weight 2</text>
+<text x="926.00" y="711.43" font-size="10" fill="#8a8a8a" text-anchor="end">threat-aware-path-planner</text>
+</svg>

@@ -1,0 +1,19 @@
+# Island chain: two land masses leave an 18 m strait at y = 46..64, and a
+# threat ring sits in the middle of it. Going around the islands is far longer
+# than crossing the strait, so the planner accepts exposure here and the peak
+# value shows how close it passes to the ring centre. Two more rings punish the
+# approach and the exit.
+size 180 110
+cell 1.0
+start 14 20
+goal 166 90
+weight 3.0
+rrt 6000
+
+threat 70 55 16 1.00
+threat 45 26 18 0.90
+threat 128 70 20 0.80
+threat 152 34 16 0.70
+
+nofly south_mass 30 0 110 0 110 46 30 46
+nofly north_mass 30 64 110 64 110 110 30 110

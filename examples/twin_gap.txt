@@ -1,0 +1,14 @@
+# Twin gap: two long no-fly walls split the map. The only opening is a 16 m
+# corridor at y = 42..58, and a threat ring is centred right on it, so the
+# planner must decide how close to the ring it is willing to squeeze.
+size 160 100
+cell 1.0
+start 8 50
+goal 152 50
+weight 5.0
+rrt 6000
+
+nofly wall_north 70 0 86 0 86 42 70 42
+nofly wall_south 70 58 86 58 86 100 70 100
+threat 78 50 15 1.0
+threat 120 24 18 0.7

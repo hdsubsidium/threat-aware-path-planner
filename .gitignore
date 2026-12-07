@@ -1,0 +1,19 @@
+# Build output
+build/
+*.o
+*.d
+*.a
+*.exe
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+compile_commands.json
+
+# Local run artifacts that are not part of the published demo
+out/
+*.log
+
+# CMake out-of-source builds
+build-*/
